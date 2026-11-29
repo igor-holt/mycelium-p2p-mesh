@@ -29,9 +29,8 @@ Checked run (`run-2026-11-29.txt`, numpy seed 42):
 
 - Crosswalk: private room `cudaqxenonhub`, path `mycelium/`
 - GitHub: https://github.com/igor-holt/mycelium-p2p-mesh
-- Google Drive:
+- Google Drive (My Drive root):
   - [mycelium_p2p_mesh.py](https://drive.google.com/file/d/1bcN98u0YocV9qQaQHuM3y-mwpcIb0Ijh/view)
-  - [README](https://drive.google.com/file/d/1aCfNRIuyfb8sUaPrNlDQz7h_dTuLPb0A/view)
   - [requirements](https://drive.google.com/file/d/1qNAx0HjzOiDMvS3paqSuU95QVvdeNgVp/view)
   - [run log](https://drive.google.com/file/d/1rI7VKeGbjDSKlvb_JLVsvM1PLg9wdUIQ/view)
 
