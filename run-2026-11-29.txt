@@ -1,0 +1,23 @@
+--- PHASE 1: Ingesting Complex Fiber Workload into Node 0 ---
+Cycle 1 Traversal Path: [0, 3, 5, 6, 5]
+Cycle 2 Traversal Path: [0, 2, 0, 2, 6]
+Cycle 3 Traversal Path: [0, 3, 5, 1, 7]
+Cycle 4 Traversal Path: [0, 4, 0, 2, 0]
+Cycle 5 Traversal Path: [0, 2, 1, 4, 0]
+
+--- NODE HEALTH CHECK (Post-Fiber) ---
+Node 0 -> Butyrate: 0.62 | Inflammation: 0.11 | Compute Allocation: 309 tokens
+Node 0 -> Butyrate: 0.62 | Inflammation: 0.11 | Compute Allocation: 309 tokens
+
+--- PHASE 2: Ingesting Toxic Ultra-Processed Stream into Node 0 ---
+Cycle 1 Traversal Path: [0, 3, 0, 2, 1]
+Cycle 2 Traversal Path: [0, 3, 5, 1, 4]
+Cycle 3 Traversal Path: [0, 3, 0, 3, 0]
+Cycle 4 Traversal Path: [0, 2, 6, 7, 6]
+Cycle 5 Traversal Path: [0, 2, 0, 4, 1]
+Cycle 6 Traversal Path: [0, 2, 1, 2, 6]
+
+--- NODE HEALTH CHECK (Post-Toxin Attack) ---
+Node 0 -> Butyrate: 0.05 | Inflammation: 0.53 | Bioelectric Potential: +25.1 mV
+Node 6 -> Butyrate: 0.31 | Inflammation: 0.30 | Bioelectric Potential: +7.3 mV
+Total Active Mycelial Edges: 15
